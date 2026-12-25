@@ -1,5 +1,7 @@
 # OMLXMenu
 
+[![test](https://github.com/lucajkaufmann/omlx-menu/actions/workflows/test.yml/badge.svg)](https://github.com/lucajkaufmann/omlx-menu/actions/workflows/test.yml)
+
 Menu bar app for people who run local models with [oMLX](https://github.com/jundot/omlx) on a Mac.
 
 <img src="docs/home.png" width="340" alt="Main window with the model, its speed and memory, and tiles for processor, graphics, memory and network">
