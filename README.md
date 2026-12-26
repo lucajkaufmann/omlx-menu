@@ -20,9 +20,16 @@ This is not an official oMLX app. oMLX has a menu bar app of its own.
 
 - Apple silicon and macOS 15 or newer. Liquid Glass needs macOS 26, older versions get the standard blur.
 - oMLX installed with Homebrew and started once with `brew services start omlx`
-- Xcode 26 or newer to build it
 
 ## Install
+
+1. Download the DMG from the [latest release](https://github.com/lucajkaufmann/omlx-menu/releases/latest), open it and
+   drag OMLXMenu to Applications.
+2. Open the app. macOS blocks it the first time, because it is not notarized. That needs a paid Apple developer account.
+3. Go to System Settings > Privacy & Security, scroll down and click "Open Anyway".
+
+macOS cannot check this app for you, so only do this if you trust it. You can also build it yourself, which needs
+Xcode 26 or newer and shows no warning:
 
 ```sh
 git clone https://github.com/lucajkaufmann/omlx-menu
@@ -30,8 +37,7 @@ cd omlx-menu
 ./build.sh
 ```
 
-This puts the app into `~/Applications`. There is no download yet, because that needs a paid Apple developer account
-for notarization.
+This puts the app into `~/Applications`.
 
 ## Privacy
 
